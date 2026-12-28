@@ -38,28 +38,20 @@
 
 ## Projects
 
-<div align="center">
-
-<a href="https://github.com/free-11/excrise"><img src="https://github-readme-stats.vercel.app/api/pin/?username=free-11&repo=excrise&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/free-11/recuit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=free-11&repo=recuit&theme=tokyonight&hide_border=true" /></a>
-
-<a href="https://github.com/free-11/student"><img src="https://github-readme-stats.vercel.app/api/pin/?username=free-11&repo=student&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/free-11/DsPhone"><img src="https://github-readme-stats.vercel.app/api/pin/?username=free-11&repo=DsPhone&theme=tokyonight&hide_border=true" /></a>
-
-</div>
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [excrise](https://github.com/free-11/excrise) | MyLife fitness app: training plans, set logging, monthly stats, weight trends | Kotlin · Compose · Spring Boot |
+| [recuit](https://github.com/free-11/recuit) | Recruitment system for a campus innovation center | Java 21 · Spring Boot 4 · MyBatis-Plus · Vue 3 |
+| [student](https://github.com/free-11/student) | Student information management system | Spring Boot · Security · MyBatis · Vue 3 |
+| [DsPhone](https://github.com/free-11/DsPhone) | Remote control for a phone-hosted AI harness over Tailscale | systemd · PWA |
 
 ## Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=free-11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=free-11&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
-
 <img src="https://streak-stats.demolab.com?user=free-11&theme=tokyonight&hide_border=true" width="65%"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=free-11&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=free-11&theme=tokyonight&no-frame=true&no-bg=true&column=7" width="100%"/>
 
 </div>
 
